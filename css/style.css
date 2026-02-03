@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.estilo{
+    background-color: blue;
+    padding: 30px;
+    margin: 10px;
+    color: rgb(154, 51, 51);
+}
+
+.fundo{
+    background-color: rgb(210, 157, 186);
+}
+
+.dark{
+    background-color: darkblue;
+    color: aliceblue;
+}
+
+.light{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
